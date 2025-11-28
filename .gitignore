@@ -1,0 +1,22 @@
+# MicroPython Specific
+boot.py
+webrepl_cfg.py
+config.py  # สำหรับเก็บข้อมูลรับรอง
+
+# Python
+__pycache__/
+*.pyc
+*.swp
+.venv/
+venv/
+env/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS Generated
+.DS_Store
+Thumbs.db
